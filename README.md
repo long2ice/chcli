@@ -1,7 +1,7 @@
 # chcli
 
 ![pypi](https://img.shields.io/pypi/v/chcli.svg?style=flat)
-![license](https://img.shields.io/github/license/long2ice/chcli)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/chcli/blob/dev/LICENSE)
 ![workflows](https://github.com/long2ice/chcli/workflows/pypi/badge.svg)
 ![workflows](https://github.com/long2ice/chcli/workflows/ci/badge.svg)
 
@@ -47,4 +47,4 @@ Options:
 
 ## License
 
-This project is licensed under the [Apache-2.0](https://github.com/long2ice/chcli/blob/master/LICENSE) License.
+This project is licensed under the [MITNC-1.0](https://github.com/long2ice/chcli/blob/dev/LICENSE) License.
